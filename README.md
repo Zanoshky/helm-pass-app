@@ -8,6 +8,10 @@
 
 <p align="center">
   <a href="https://play.google.com/store/apps/details?id=com.zanoshky.helmpass&referrer=utm_source%3Dgithub%26utm_medium%3Dreadme%26utm_campaign%3Dhelmpass-2026-11"><b>Google Play</b></a> ·
+  <a href="https://zanoshky.github.io/helm-pass-app/"><b>User guide</b></a> ·
+  <a href="https://zanoshky.github.io/helm-pass-app/cookbook.html"><b>Cookbook</b></a> ·
+  <a href="https://zanoshky.github.io/helm-pass-app/runbook.html"><b>Runbook</b></a> ·
+  <a href="https://zanoshky.github.io/helm-pass-app/faq.html"><b>FAQ</b></a> ·
   <a href="https://helmpass.zanoski.com"><b>helmpass.zanoski.com</b></a> ·
   <a href="https://github.com/Zanoshky/helm-pass-app/issues/new/choose"><b>Report a bug</b></a>
 </p>
@@ -16,9 +20,9 @@
   <img src="docs/img/screen.webp" width="320" alt="A screen of Helm Pass">
 </p>
 
-This repo is the public home for Helm Pass users. Users report bugs and request features here. Helm Pass is an Android study app. The app is free. An optional Pro is a single payment. The source code is not in this repo.
+This repo is the public home for Helm Pass users. It holds the [user guide](https://zanoshky.github.io/helm-pass-app/) for version 1.27 (30), with a cookbook, a runbook and a FAQ. Users report bugs and request features here. Helm Pass is an Android study app. The app is free. An optional Pro is a single payment. The source code is not in this repo.
 
-Helm Pass is an independent study aid. It does not represent a government entity. It does not issue licences.
+Helm Pass is an independent study aid. It does not represent a government entity. It does not issue licences. The official sources are in the [guide](https://zanoshky.github.io/helm-pass-app/#sources).
 
 ## Quick start
 
