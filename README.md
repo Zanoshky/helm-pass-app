@@ -20,7 +20,7 @@
   <img src="docs/img/screen.webp" width="320" alt="A screen of Helm Pass">
 </p>
 
-This repo is the public home for Helm Pass users. It holds the [user guide](https://zanoshky.github.io/helm-pass-app/) for version 1.27 (30), with a cookbook, a runbook and a FAQ. Users report bugs and request features here. Helm Pass is an Android study app. The app is free. An optional Pro is a single payment. The source code is not in this repo.
+This repo is the public home for Helm Pass users. It holds the [user guide](https://zanoshky.github.io/helm-pass-app/) for version 1.28 (31), with a cookbook, a runbook and a FAQ. Users report bugs and request features here. Helm Pass is an Android study app. The app is free. An optional Pro is a single payment. The source code is not in this repo.
 
 Helm Pass is an independent study aid. It does not represent a government entity. It does not issue licences. The official sources are in the [guide](https://zanoshky.github.io/helm-pass-app/#sources).
 
